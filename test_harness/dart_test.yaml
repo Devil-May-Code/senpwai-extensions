@@ -1,0 +1,10 @@
+tags:
+  # Live checks against the real sites. Availability and rate-limit dependent.
+  # Run with: flutter test --tags network --run-skipped
+  network:
+    skip: Requires live third-party network services.
+
+  # Sources whose hosts are browserHosts need Senpwai's WebView session, which
+  # only exists inside the running app.
+  browser:
+    skip: Requires the in-app WebView browser transport.

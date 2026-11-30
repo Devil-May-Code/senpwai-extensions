@@ -1,0 +1,20 @@
+{
+  "id": "tokyoinsider",
+  "name": "TokyoInsider",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "icon": "icon.png",
+  "color": "#43A047",
+  "hosts": ["www.tokyoinsider.com"],
+  "browserHosts": ["www.tokyoinsider.com"],
+  "hostConcurrency": { "www.tokyoinsider.com": 10 },
+  "sources": [
+    {
+      "id": "tokyoinsider",
+      "name": "TokyoInsider",
+      "capabilities": [],
+      "maxConcurrentEpisodes": 10
+    }
+  ],
+  "settings": []
+}

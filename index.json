@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "name": "Senpwai Extensions",
+  "extensions": [
+    {
+      "id": "animeheaven",
+      "name": "AnimeHeaven",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "animeheaven",
+      "files": {
+        "manifest.json": "ed4be1084d0b4c908c84acf3e28b4d30f23b95503f0e4ee63ed68d752a88737f",
+        "index.js": "c7a6b06718693fa54d0ae18eb7fb98ce4a68b1e42ea7accf8c3df928495d4303",
+        "icon.png": "b452beab240f8f9b3bd4ca14ed7081f30ad2726df00ad8521d21eecbf2d2f71d"
+      }
+    },
+    {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "animepahe",
+      "files": {
+        "manifest.json": "68bcb4747edbf14824b344528f69c99f438ed454537f27cff7da4deb5fddb2e5",
+        "index.js": "35c4108a3188a0af5955c54a23d21e7d59a0611256a02efd298dfcdc0896b900",
+        "icon.png": "97d23ed2a07bf68add10eb7f34f18895ff1d743b643794fd580994e3768c4084"
+      }
+    },
+    {
+      "id": "nyaa",
+      "name": "Nyaa",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "path": "nyaa",
+      "files": {
+        "manifest.json": "ddfa79387ea560717c52ff0d90b9dadc99b1f9c1fec15dea1217a39122772c0e",
+        "index.js": "c56420780b6441100f1608113201a193d2eb133e21915c131c7df1bbddc11b99",
+        "icon.png": "03cefc9a0c579bf2ea221b71b55514475f3a6c4a92713038d18a9ffee3b310c9"
+      }
+    },
+    {
+      "id": "tokyoinsider",
+      "name": "TokyoInsider",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "tokyoinsider",
+      "files": {
+        "manifest.json": "0ab72957f9e08068ce73b7f711600007c606fe6bd879c60dfe14657017dff385",
+        "index.js": "79a3cb82386790b50103343445d6e681f377110543536627e7db33b51140b3bf",
+        "icon.png": "39b0ef1dd12be1acb4a6bc281238ea5d6b534c9871d25f2928c0c0de4260d5f3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Hashes in index.json cover the exact committed bytes, so never convert line endings.
+* -text

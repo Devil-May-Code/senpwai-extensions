@@ -1,0 +1,46 @@
+{
+  "id": "nyaa",
+  "name": "Nyaa",
+  "version": "1.1.0",
+  "apiVersion": 1,
+  "icon": "icon.png",
+  "color": "#2196F3",
+  "hosts": ["nyaa.si"],
+  "browserHosts": [],
+  "hostConcurrency": { "nyaa.si": 5 },
+  "sources": [
+    {
+      "id": "nyaa",
+      "name": "Nyaa",
+      "capabilities": ["torrentSearch"]
+    }
+  ],
+  "settings": [
+    {
+      "key": "category",
+      "type": "select",
+      "label": "Category",
+      "description": "Which releases to search.",
+      "default": "english",
+      "options": {
+        "english": "English-translated",
+        "nonEnglish": "Non-English-translated",
+        "raw": "Raw"
+      }
+    },
+    {
+      "key": "trustedOnly",
+      "type": "toggle",
+      "label": "Trusted uploaders only",
+      "description": "Skip releases from uploaders Nyaa hasn't marked as trusted.",
+      "default": false
+    },
+    {
+      "key": "extraTerms",
+      "type": "text",
+      "label": "Extra search terms",
+      "description": "Added to every search, for example a release group you prefer.",
+      "default": ""
+    }
+  ]
+}

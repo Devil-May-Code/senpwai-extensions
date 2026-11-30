@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  index:
+    name: Index and types
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Check index.json is up to date
+        run: node scripts/build-index.mjs --check
+
+      - name: Type-check extensions
+        run: ./scripts/typecheck.sh
+
+  test:
+    name: Offline tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # The harness depends on Senpwai by path (../../senpwai from
+    # test_harness/), so both repos are checked out side by side in the
+    # workspace. Set the SENPWAI_REPO / SENPWAI_REF repository variables to
+    # test against a fork or branch.
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: senpwai-extensions
+
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.SENPWAI_REPO || 'SenZmaKi/Senpwai' }}
+          ref: ${{ vars.SENPWAI_REF }}
+          path: senpwai
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        working-directory: senpwai-extensions/test_harness
+        run: flutter pub get
+
+      - name: Analyze
+        working-directory: senpwai-extensions/test_harness
+        run: flutter analyze --no-pub
+
+      - name: Check formatting
+        working-directory: senpwai-extensions/test_harness
+        run: dart format --output=none --set-exit-if-changed test
+
+      # Network and browser tests are skipped by dart_test.yaml.
+      - name: Run tests
+        working-directory: senpwai-extensions/test_harness
+        run: flutter test --no-pub

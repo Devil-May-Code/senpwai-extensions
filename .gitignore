@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+
+# Flutter test harness
+test_harness/.dart_tool/
+test_harness/build/
+test_harness/pubspec.lock
+# Local override of the Senpwai checkout used by the tests.
+test_harness/pubspec_overrides.yaml

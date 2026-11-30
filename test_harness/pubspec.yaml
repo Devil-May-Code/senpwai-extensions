@@ -1,0 +1,24 @@
+name: senpwai_extensions_test
+description: Runs the extensions in this repository through Senpwai's own extension runtime.
+publish_to: none
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # A sibling checkout of the Senpwai app. CI checks it out next to this repo.
+  senpwai:
+    path: ../../senpwai
+  dio: ^5.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Matches the app, which uses Material icons.
+flutter:
+  uses-material-design: true
