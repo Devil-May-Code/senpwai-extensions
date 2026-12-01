@@ -61,6 +61,12 @@ function validate(folder, manifest) {
   if (!Array.isArray(manifest.hosts)) fail(folder, '"hosts" must be a list');
   if (!Array.isArray(manifest.sources) || manifest.sources.length === 0) {
     fail(folder, '"sources" must list at least one source');
+  } else {
+    for (const source of manifest.sources) {
+      if (source.priority !== undefined && !Number.isInteger(source.priority)) {
+        fail(folder, `source "${source.id}": "priority" must be an integer`);
+      }
+    }
   }
   if (manifest.icon !== undefined) {
     const icon = manifest.icon;

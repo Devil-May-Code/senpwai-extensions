@@ -1,7 +1,7 @@
 {
   "id": "tokyoinsider",
   "name": "TokyoInsider",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 1,
   "icon": "icon.png",
   "color": "#43A047",
@@ -12,6 +12,7 @@
     {
       "id": "tokyoinsider",
       "name": "TokyoInsider",
+      "priority": 10,
       "capabilities": [],
       "maxConcurrentEpisodes": 10
     }

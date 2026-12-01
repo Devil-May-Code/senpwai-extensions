@@ -1,7 +1,7 @@
 {
   "id": "animepahe",
   "name": "AnimePahe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 1,
   "icon": "icon.png",
   "color": "#FF8C00",
@@ -12,6 +12,7 @@
     {
       "id": "animepahe",
       "name": "AnimePahe",
+      "priority": 20,
       "capabilities": [],
       "maxConcurrentEpisodes": 10
     }

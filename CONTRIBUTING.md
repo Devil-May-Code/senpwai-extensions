@@ -52,6 +52,10 @@ Besides the API fields, a manifest may set `icon` (a square PNG in the
 extension folder) and `color` (`#RRGGBB`), the accent colour Senpwai shows
 for its sources.
 
+Each source sets `priority`, its default place in Senpwai's source order,
+highest first. Users can still reorder sources themselves. Currently:
+AnimeHeaven 40, Nyaa 30, AnimePahe 20, TokyoInsider 10.
+
 ## Releasing
 
 1. Edit the extension.

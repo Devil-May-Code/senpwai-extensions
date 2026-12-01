@@ -19,9 +19,9 @@ Devil-May-Code/senpwai-extensions
 Install the extensions you want. Updates show up on the same page whenever an
 extension changes.
 
-Recommended source priority, the order used below: **AnimeHeaven, Nyaa,
-AnimePahe, TokyoInsider**. Set it under **Settings → Sources & Search →
-Source Priority & Activation**.
+Sources are tried in this order, the same as below: **AnimeHeaven, Nyaa,
+AnimePahe, TokyoInsider**. To change it, drag them under **Settings → Sources
+& Search → Source Priority & Activation**.
 
 ## At a glance
 
