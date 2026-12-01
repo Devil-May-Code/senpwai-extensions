@@ -44,9 +44,9 @@ repo, kept in sync by hand. Start each `index.js` with:
 The existing extensions cover the common cases:
 
 - `animeheaven`: HTML scraping.
+- `nyaa`: a torrent index with user settings.
 - `animepahe`: a JSON API with link resolution through the browser.
 - `tokyoinsider`: encoded links.
-- `nyaa`: a torrent index with user settings.
 
 Besides the API fields, a manifest may set `icon` (a square PNG in the
 extension folder) and `color` (`#RRGGBB`), the accent colour Senpwai shows
