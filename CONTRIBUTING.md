@@ -21,7 +21,7 @@ install.sh              copies extensions into a local Senpwai, for development
 
 Senpwai reads `index.json` from the default branch. The repository protocol
 (index format, what Senpwai checks on install) is documented in Senpwai's
-[docs/extension-repositories.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extension-repositories.md).
+[docs/extensions/repositories.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extensions/repositories.md).
 
 ## Writing an extension
 
@@ -32,9 +32,9 @@ QuickJS engine with no DOM, `fetch` or Node APIs; HTTP, HTML parsing, crypto,
 file-name parsing and the user's settings go through `ctx`.
 
 The canonical reference is Senpwai's
-[docs/extension-api.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extension-api.md).
-`extension-api.d.ts` here is a copy of `docs/extension-api.d.ts` from that
-repo, kept in sync by hand. Start each `index.js` with:
+[docs/extensions/api.md](https://github.com/SenZmaKi/Senpwai/blob/master/docs/extensions/api.md).
+`extension-api.d.ts` here is a copy of `docs/extensions/extension-api.d.ts`
+from that repo, kept in sync by hand. Start each `index.js` with:
 
 ```js
 // @ts-check
@@ -126,5 +126,5 @@ Keep extensions small and dependency free: one plain script, no bundler
 unless you need one. Comment only what the code can't say, usually why a
 site behaves the way it does.
 
-Changes to `extension-api.d.ts` belong in Senpwai's `docs/extension-api.d.ts`
-first; copy it here afterwards.
+Changes to `extension-api.d.ts` belong in Senpwai's
+`docs/extensions/extension-api.d.ts` first; copy it here afterwards.

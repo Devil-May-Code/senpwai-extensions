@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes index.json from every top-level folder that holds a manifest.json.
-// See docs/extension-repositories.md in the Senpwai repo for the format.
+// See docs/extensions/repositories.md in the Senpwai repo for the format.
 //
 //   node scripts/build-index.mjs           regenerate index.json
 //   node scripts/build-index.mjs --check   fail if index.json is out of date
