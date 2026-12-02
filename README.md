@@ -97,8 +97,25 @@ Want to fix it yourself or add a source? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Disclaimer
 
-These extensions are maintained independently of Senpwai. Senpwai doesn't
-host, endorse or control any of the sites they reach, and this repository
-doesn't host any content.
-
-Oh yeah, and btw my name is Dante, ef you!
+- **Code only.** This repository contains source code and nothing else. It
+  doesn't host, upload, store or distribute any video, torrent or other
+  media.
+- **Runs on your device.** An extension only reads pages and links that a
+  site already makes publicly available, and only when you search or download
+  in your own copy of Senpwai. Nothing runs on a server we control.
+- **No affiliation.** We aren't affiliated with or endorsed by any of the
+  sites these extensions reach, and we aren't responsible for what they host.
+  Names, logos and trademarks belong to their owners and are only used to
+  identify each source.
+- **Independent of Senpwai.** These extensions are maintained independently
+  of Senpwai. Senpwai doesn't host, endorse or control them or the sites they
+  reach.
+- **Your responsibility.** You're responsible for how you use these
+  extensions and for following the laws where you live and the terms of the
+  sites you visit. Only download what you have the right to access.
+- **No warranty.** Everything here is provided "as is", without warranty of
+  any kind. The maintainers aren't liable for any claim, damages or other
+  liability arising from its use.
+- **Rights holders.** If you believe an extension infringes your rights, open
+  an issue with the details and we'll review it and remove the extension
+  where appropriate.
