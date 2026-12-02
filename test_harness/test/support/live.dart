@@ -57,7 +57,7 @@ Future<ExtensionAnime> expectMatch(
     isTrue,
     reason: '${anime.title.display}: ${state.error}',
   );
-  final match = state.result!.result;
+  final match = state.result!;
   if (title != null) expect(match.title, title);
   return match;
 }
